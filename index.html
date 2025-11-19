@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HealCare Hospital — Book Appointments</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">HC</div>
+        <div>
+          <div>HealCare Hospital</div>
+          <div class="sub">Trusted care • Online appointments</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#doctors">Doctors</a></li>
+          <li><a href="#appointments">My Appointments</a></li>
+        </ul>
+      </nav>
+
+      <div><a class="cta" href="#book">Book Now</a></div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-grid">
+
+        <!------ LEFT CONTENT ------>
+        <div>
+          <div class="card">
+            <h1>Book appointments quickly — check doctor availability</h1>
+            <p class="lead">Choose a doctor, pick a date & time, and confirm your appointment.</p>
+
+            <!-- SERVICES -->
+            <div id="services" class="services">
+              <div class="service card">
+                <div class="icon">ER</div>
+                <div>
+                  <strong>Emergency Care</strong>
+                  <div class="small">24/7 emergency and triage.</div>
+                </div>
+              </div>
+
+              <div class="service card">
+                <div class="icon">GP</div>
+                <div>
+                  <strong>General Physician</strong>
+                  <div class="small">Primary care & health checks.</div>
+                </div>
+              </div>
+
+              <div class="service card">
+                <div class="icon">LAB</div>
+                <div>
+                  <strong>Diagnostic Lab</strong>
+                  <div class="small">Trusted lab tests & reports.</div>
+                </div>
+              </div>
+
+              <div class="service card">
+                <div class="icon">SUR</div>
+                <div>
+                  <strong>Surgery</strong>
+                  <div class="small">Minor & major surgical procedures.</div>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="mt">How it works</h3>
+            <ol>
+              <li>Choose a doctor from the list.</li>
+              <li>Select a date — available slots will appear.</li>
+              <li>Fill patient info and confirm.</li>
+            </ol>
+          </div>
+
+          <!------ DOCTORS LIST ------>
+          <section id="doctors" class="doctors">
+            <h2 class="mt">Available Doctors</h2>
+            <div class="doc-grid card" id="doctorsList"></div>
+          </section>
+
+          <!------ APPOINTMENTS ------>
+          <section id="appointments" class="appointments">
+            <h2 class="mt">My Appointments</h2>
+            <div id="apptsList"></div>
+          </section>
+        </div>
+
+        <!------ RIGHT QUICK BOOK FORM ------>
+        <aside class="quick-book card" id="book">
+          <h3>Quick Book</h3>
+
+          <div class="field">
+            <label for="doctorSelect">Doctor</label>
+            <select id="doctorSelect"></select>
+          </div>
+
+          <div class="field">
+            <label for="dateInput">Date</label>
+            <input id="dateInput" type="date">
+          </div>
+
+          <div class="field" id="slotsContainer" style="display:none">
+            <label>Available slots</label>
+            <div id="slots"></div>
+          </div>
+
+          <div id="patientForm" style="display:none">
+            <div class="field">
+              <label for="nameInput">Patient name</label>
+              <input id="nameInput" type="text">
+            </div>
+
+            <div class="field">
+              <label for="phoneInput">Phone</label>
+              <input id="phoneInput" type="tel" placeholder="10-digit mobile">
+            </div>
+
+            <button class="primary" id="confirmBtn">Confirm Appointment</button>
+          </div>
+
+          <div class="small">Select doctor & date to see availability.</div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
